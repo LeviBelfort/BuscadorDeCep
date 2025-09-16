@@ -1,0 +1,85 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #1a1a1a;
+}
+
+h1 {
+    text-transform: uppercase;
+    text-align: center;
+    margin-bottom: 10px;
+    animation: pulsar 2s infinite ease-in-out alternate;
+}
+
+@keyframes pulsar {
+    0% {
+        transform: scale(1);
+        color: #252525;
+    }
+
+    100% {
+        transform: scale(1.02);
+        color: #00ffdd;
+    }
+}
+
+input[type="text"] {
+    font-size: 15px;
+    border: 0;
+    outline: 0;
+    padding: 15px 15px;
+    border-radius: 5px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    width: 100%;
+    background-color: #00ffdd;
+}
+
+button {
+    border: 0;
+    border-radius: 5px;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    margin-bottom: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #00ffdd;
+    background-color: #414141;
+    display: block;
+    padding: 10px 60px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+button:hover {
+    background-color: #252525;
+}
+
+.credito {
+    color: #252525;
+    font-style: italic;
+    font-size: 14px;
+    text-align: end;
+    margin-top: 10px;
+}
+
+.background {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #868686;
+}
+
+@media (max-width: 502px) {
+    .background {
+        margin: 50px 15px;
+    }
+}
